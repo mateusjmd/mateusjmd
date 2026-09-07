@@ -6,11 +6,9 @@
 
 <br/>
 
-> *"I turn complex data into scientific knowledge — from synchrotron tomography to computational modeling."*
+I'm an undergraduate student pursuing a Bachelor of Science and Technology at [**Ilum – School of Science**](https://ilum.cnpem.br/), with interests in Data Science, Machine Learning, and Artificial Intelligence. I work as an undergraduate researcher in the Data Science Group at the [**Brazilian Synchrotron Light Laboratory (LNLS/CNPEM)**](https://lnls.cnpem.br/), where I develop and evaluate self-supervised learning methods and foundation models for 3D representation learning in synchrotron X-ray tomography.
 
-I'm an undergraduate student in **Bachelor of Science and Technology** at [**Ilum – School of Science**](https://ilum.cnpem.br/), focused on Data Science, Machine Learning, and Artificial Intelligence. I work as an intern in the **Data Science Group** at the [**Brazilian Synchrotron Light Laboratory (LNLS/CNPEM)**](https://lnls.cnpem.br/), where I evaluate Neural Network architectures for volumetric segmentation of synchrotron X-ray microtomography data.
-
-My drive is to bridge mathematical rigor, scientific programming, and creativity to solve real problems at the interface of science and computation.
+My broader interests include Computer Vision, Physics-Informed Machine Learning (PINNs), and Large Language Models (LLMs), particularly in interdisciplinary scientific and bioinformatics applications.
 
 <br/>
 

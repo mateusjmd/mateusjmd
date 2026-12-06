@@ -8,7 +8,7 @@
 
 I'm an undergraduate student pursuing a Bachelor of Science and Technology at [**Ilum – School of Science**](https://ilum.cnpem.br/), with interests in Data Science, Machine Learning, and Artificial Intelligence. I work as an undergraduate researcher in the Data Science Group at the [**Brazilian Synchrotron Light Laboratory (LNLS/CNPEM)**](https://lnls.cnpem.br/), where I develop and evaluate self-supervised learning methods and foundation models for 3D representation learning in synchrotron X-ray tomography.
 
-My broader interests include Computer Vision, Physics-Informed Machine Learning (PINNs), and Large Language Models (LLMs), particularly in interdisciplinary scientific and bioinformatics applications.
+My broader interests include Computer Vision, Physics-Informed Machine Learning (PINNs), World Models and Large Language Models (LLMs), particularly in interdisciplinary scientific and bioinformatics applications.
 
 <br/>
 
